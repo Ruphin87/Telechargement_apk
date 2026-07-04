@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Message_Ko - Application de messagerie moderne et sécurisée pour Android">
+    <meta name="theme-color" content="#060c1f">
+    <title>Message_Ko - Messagerie Sécurisée</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="nav-content">
+                <a href="#hero" class="logo-link">
+                    <img src="logo.svg" alt="Message_Ko" class="logo">
+                </a>
+
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#hero">Accueil</a></li>
+                    <li><a href="#features">Fonctionnalités</a></li>
+                    <li><a href="#team">Équipe</a></li>
+                    <li><a href="#download">Télécharger</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li class="nav-cta">
+                        <button onclick="downloadLatestAPK()" class="btn btn-primary">
+                            <img src="icons/download.svg" alt=""> Télécharger
+                        </button>
+                    </li>
+                </ul>
+
+                <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+                    <img src="icons/menu.svg" alt="Menu">
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <span class="hero-badge"><span class="dot"></span> Disponible sur Android</span>
+
+                <h1 class="hero-title">Message_Ko, la messagerie<br><span class="accent-text">simple et sécurisée</span></h1>
+                <p class="hero-subtitle">Communiquez en toute confiance</p>
+                <p class="hero-description">
+                    Chat privé, appels audio &amp; vidéo, partage de fichiers et notifications
+                    en temps réel — une application complète construite avec Flutter et Supabase.
+                </p>
+
+                <div class="hero-buttons">
+                    <button onclick="downloadLatestAPK()" class="btn btn-primary btn-large">
+                        <img src="icons/download.svg" alt="Download">
+                        Télécharger l'APK
+                    </button>
+                    <a href="#features" class="btn btn-secondary btn-large">Découvrir les fonctionnalités</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="hero-stat"><strong>100%</strong><span>Gratuit</span></div>
+                    <div class="hero-stat"><strong>2</strong><span>Développeurs</span></div>
+                    <div class="hero-stat"><strong>24/7</strong><span>Disponible</span></div>
+                </div>
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+                <div class="phone-mock">
+                    <div class="phone-notch"></div>
+                    <div class="phone-header">
+                        <div class="phone-avatar"></div>
+                        <div class="phone-header-text">
+                            <strong>Message_Ko</strong>
+                            <span>en ligne</span>
+                        </div>
+                    </div>
+                    <div class="phone-body">
+                        <div class="bubble in">Salama e, efa nahazo vokatra farany ve ? 👋</div>
+                        <div class="bubble out">Yeu, fa tena mahafinaritra ilay izy🔥</div>
+                        <div class="bubble in">Sady tena mafy ny securité'ny.</div>
+                        <div class="bubble out">Ndao entanina ny rehetra.</div>
+                        <div class="typing-indicator"><span></span><span></span><span></span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section id="features" class="features">
+        <div class="section-container">
+            <div class="section-head">
+                <span class="eyebrow">Fonctionnalités</span>
+                <h2 class="section-title">Tout ce qu'il faut pour rester connecté</h2>
+                <p class="section-subtitle">Une messagerie complète pensée pour la rapidité, la confidentialité et la simplicité d'usage.</p>
+            </div>
+            <div class="features-grid" id="features-grid"></div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section id="team" class="team">
+        <div class="section-container">
+            <div class="section-head">
+                <span class="eyebrow">L'équipe</span>
+                <h2 class="section-title">Développée avec passion</h2>
+                <p class="section-subtitle">Deux développeurs, une seule mission : offrir une messagerie fiable et agréable à utiliser.</p>
+            </div>
+            <div class="team-grid" id="team-grid"></div>
+        </div>
+    </section>
+
+    <!-- DOWNLOAD -->
+    <section id="download" class="download">
+        <div class="section-container">
+            <div class="download-card">
+                <span class="eyebrow">Télécharger</span>
+                <h2 class="section-title">Prêt à commencer ?</h2>
+                <p class="download-subtitle">Téléchargez la dernière version de Message_Ko pour Android</p>
+
+                <div id="latest-version" class="version-info"></div>
+
+                <button onclick="downloadLatestAPK()" class="btn btn-primary btn-large download-btn">
+                    <img src="icons/android.svg" alt=""> Télécharger maintenant
+                </button>
+                <p class="download-note">Fichier APK · Android 8.0 et versions ultérieures</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="faq">
+        <div class="section-container">
+            <div class="section-head">
+                <span class="eyebrow">Questions fréquentes</span>
+                <h2 class="section-title">Vous avez des questions ?</h2>
+                <p class="section-subtitle">Voici les réponses aux questions les plus posées sur Message_Ko.</p>
+            </div>
+            <div class="faq-list" id="faq-list"></div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container section-container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="logo.svg" alt="Message_Ko" class="logo">
+                    <p class="footer-desc">Application de messagerie moderne pour Android, construite avec Flutter et Supabase. Chat, appels et partage de fichiers, en toute sécurité.</p>
+                    <div class="footer-socials">
+                        <a href="https://github.com/USERNAME/REPOSITORY" target="_blank" rel="noopener" aria-label="GitHub">
+                            <img src="icons/github.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#hero">Accueil</a></li>
+                        <li><a href="#features">Fonctionnalités</a></li>
+                        <li><a href="#team">Équipe</a></li>
+                        <li><a href="#download">Télécharger</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="footer-contact-item">
+                        <span class="icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"></path><path d="M22 6 12 13 2 6"></path><path d="M2 6h20v12H2z"></path></svg>
+                        </span>
+                        <div>
+                            <strong>Email</strong>
+                            <a href="mailto:contact@messageko.app">contact@messageko.app</a>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="icon-wrap">
+                            <img src="icons/github.svg" alt="" style="width:15px;filter:invert(65%) sepia(70%) saturate(2000%) hue-rotate(165deg);">
+                        </span>
+                        <div>
+                            <strong>Code source</strong>
+                            <a href="https://github.com/Ruphin87/App_message_mobile" target="_blank" rel="noopener">github.com</a>
+                        </div>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="icon-wrap">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 6v6l4 2"></path></svg>
+                        </span>
+                        <div>
+                            <strong>Support</strong>
+                            <span>Réponse sous 48h, du lundi au vendredi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Message_Ko. Développé avec Flutter et Supabase.</p>
+                <div class="footer-bottom-links">
+                    <a href="#faq">FAQ</a>
+                    <a href="mailto:contact@messageko.app">Contact</a>
+                    <a href="https://github.com/Ruphin87/App_message_mobile" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Retour en haut">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

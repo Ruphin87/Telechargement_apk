@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 210 48" height="48" width="210">
+  <rect fill="#0b1530" rx="12" height="44" width="44" y="2" x="0"></rect>
+  <path fill="#3d6bf0" d="M9 15a4 4 0 0 1 4-4h18a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H17l-5 5v-5h-3a4 4 0 0 1-4-4V15Z"></path>
+  <circle fill="#38bdf8" r="1.8" cy="20" cx="16"></circle>
+  <circle fill="#38bdf8" r="1.8" cy="20" cx="22"></circle>
+  <circle fill="#38bdf8" r="1.8" cy="20" cx="28"></circle>
+  <text fill="#eef2fc" font-weight="700" font-size="24" font-family="'Space Grotesk', 'Segoe UI', sans-serif" y="31" x="56">Message<tspan fill="#38bdf8">_Ko</tspan></text>
+</svg>
